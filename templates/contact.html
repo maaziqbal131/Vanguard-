@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="form-container">
+    <h2 style="margin-bottom: 20px; text-align: center;">Secure Intake Portal</h2>
+    <form onsubmit="alert('Signal transmitted securely.'); return false;">
+        <div class="form-group">
+            <label>Comms ID / Name</label>
+            <input type="text" required>
+        </div>
+        <div class="form-group">
+            <label>Secure Email Address</label>
+            <input type="email" required>
+        </div>
+        <div class="form-group">
+            <label>Incident Details / Message</label>
+            <textarea rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn" style="width: 100%;">Transmit Signal</button>
+    </form>
+</div>
+{% endblock %}
